@@ -680,7 +680,7 @@ def _save_frames(datas, metadata, camera, dataset_id, view_num):
         
         # Add OSM tiles (includes labels)
         osm = OSM()
-        ax_map.add_image(osm, 14)
+        ax_map.add_image(osm, 12)
 
         # Plot the NWS flood threshold levels on the data axis (only for NWLON data) #
         mhhw = 0
