@@ -584,6 +584,13 @@ def _save_frames(datas, metadata, camera, dataset_id, view_num):
     Save each frame of a movie.
     '''
 
+    try:
+        dataset_id = int(dataset_id)
+        NWLON = True
+        
+    except ValueError:
+        NWLON = False
+        
     datas = datas[datas['image'] != ''].reset_index(drop=True)  # Drop missing image rows 
     datas['frame'] = ''
     
